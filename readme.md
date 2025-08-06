@@ -1,0 +1,7 @@
+Academic Glossary
+A static HTML + CSS glossary site with key tech terms.
+Features:
+- No JavaScript
+- Clean layout and easy to read
+- Hosted on GitHub Pages
+- Full Git + GitHub version control workflow
